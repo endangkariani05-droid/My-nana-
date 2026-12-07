@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookSpace - Perpustakaan Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 onclick="hartaKarun()">BookSpace</h1>
+    <p>Perpustakaan Digital</p>
+</header>
+
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#koleksi">Koleksi Buku</a>
+    <a href="#tentang">Tentang</a>
+</nav>
+
+<section id="beranda" class="welcome">
+    <h2>Assalamualaikum Ahlan Wasahlan</h2>
+    <p>Selamat datang di perpustakaan digital BookSpace.</p>
+</section>
+
+<section id="koleksi">
+    <h2>Koleksi Buku</h2>
+
+    <div class="books">
+        <div class="book">
+            <h3>Laskar Pelangi</h3>
+            <p>Andrea Hirata</p>
+            <button onclick="simpanBuku('Laskar Pelangi')">
+                Simpan Buku
+            </button>
+        </div>
+
+        <div class="book">
+            <h3>Bumi</h3>
+            <p>Tere Liye</p>
+            <button onclick="simpanBuku('Bumi')">
+                Simpan Buku
+            </button>
+        </div>
+
+        <div class="book">
+            <h3>Filosofi Teras</h3>
+            <p>Henry Manampiring</p>
+            <button onclick="simpanBuku('Filosofi Teras')">
+                Simpan Buku
+            </button>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Buku Saya</h2>
+    <ul id="daftarBuku"></ul>
+</section>
+
+<footer>
+    <p>© 2026 BookSpace - Perpustakaan Digital</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
